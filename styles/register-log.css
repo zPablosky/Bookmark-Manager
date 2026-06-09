@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --color_Background: rgba(208, 217, 228, 0.692);
+    --prymary_Color: rgb(1, 49, 1);
+    --primary_Text: rgba(2, 6, 58, 0.993);
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 2rem 0px;
+    box-sizing: border-box;
+    background-color: var(--color_Background);
+    font-family: "Inter", sans-serif;
+}
+
+.container-form-sign-in, .container-form-log-in{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    background-color: #fff;
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: 0 0 24px 4px rgba(0, 0, 0, 0.13);
+    width: 480px;
+}
+
+.container-form-sign-in header, .container-form-log-in header{
+    text-align: center;
+    color: var(--primary_Text);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.container-form-sign-in header span, .container-form-log-in header span{
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--prymary_Color);
+}
+
+.container-form-sign-in header p{
+    font-size: 16px;
+    font-weight: 600;
+    color: rgb(3, 31, 3);
+}
+
+.container-form-sign-in .form-sing-in, .container-form-log-in .form-log-in{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.container-form-sign-in .form-sing-in div, 
+.container-form-log-in .form-log-in div{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-sing-in .input-form article, .input-form-log-in article{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 0px 12px;
+}
+
+.form-sing-in .input-form article:hover, .input-form-log-in article:hover{
+    border: 1px solid rgb(130, 168, 147);
+    transition: all .3s ease;
+}
+
+.form-sing-in label, .form-sing-in .input-form article i,
+.input-form-log-in label, .input-form-log-in article i{
+    font-weight: 700;
+    color: var(--primary_Text);
+}
+
+.input-form-log-in label, .input-form-log-in article .btnViewPassword,
+.form-sing-in label, .form-sing-in .input-form article .btnViewPassword{
+    border: none;
+    background-color: transparent;
+    font-size: 16px;
+}
+
+.form-sing-in label, .form-sing-in .input-form article input,
+.input-form-log-in label, .input-form-log-in article input{
+    padding: 8px 12px;
+    width: 100%;
+    outline: none;
+    border: none;
+    color: var(--primary_Text);
+}
+
+.container-form-sign-in .sectionCreateAccount,
+.container-form-log-in .start-sign-in{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding-top: 24px;
+}
+
+.container-form-sign-in .sectionCreateAccount button,
+.container-form-log-in .start-sign-in button{
+    background-color: var(--prymary_Color);
+    color: #fff;
+    padding: 12px 24px;
+    text-align: center;
+    border: none;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.container-form-sign-in .sectionCreateAccount button:hover,
+.container-form-log-in .start-sign-in button:hover{
+    background-color: rgb(2, 73, 34);
+    transition: all .3s ease;
+}
+
+.container-form-sign-in .sectionCreateAccount span,
+.container-form-log-in .start-sign-in span{
+    text-align: center;
+    font-size: 14px;
+    padding-top: 24px;
+}
+
+.container-form-log-in .start-sign-in .AccountOption{
+    display: grid;
+    grid-template-columns: 160px 250px;
+    gap: 14px;
+    padding-top: 24px;
+ }
+
+ .container-form-sign-in .sectionCreateAccount .AccountOption{
+    display: grid;
+    grid-template-columns: 195px 250px;
+    gap: 14px;
+    padding-top: 24px;
+ }
+
+ .container-form-log-in .start-sign-in .AccountOption div:nth-child(1),
+ .container-form-sign-in .sectionCreateAccount .AccountOption div:nth-child(1){
+    text-align: left;
+    color: var(--primary_Text);
+ }
+
+.container-form-log-in .start-sign-in .AccountOption div:nth-child(2) a,
+.container-form-sign-in .sectionCreateAccount .AccountOption div:nth-child(2) a{
+    text-decoration: none;
+    text-align: left;
+    color: var(--prymary_Color);
+    font-weight: 700;
+}
+
+.container-form-log-in .start-sign-in .AccountOption{
+    margin-top: 24px;
+}
+
+.container-alert-message{
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    position: absolute;
+    width: 100%;
+    margin-left: -25px;
+    height: 95vh;
+}
+
+.container-alert-message .wrapper-alert{
+    width: 370px;
+    height: 20px;
+    background-color: rgb(2, 73, 34);
+    color: #fff;
+    padding: 12px 16px;
+    border-radius: 12px;
+    position: fixed;
+}
+
+.display_Content_No_View{
+    display: none;
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles/app.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Bookmark Manager | Pablodev</title>
+    <link rel="icon" type="image/png" href="/src/logo_web.png">
+</head>
+<body>
+    
+    <div class="navbar_Sidebar">
+        <div class="logo_NavbarSideber">
+            <div>
+                <i class="ri-bookmark-line"></i>
+            </div>
+            Bookmark Manager
+        </div>
+
+        <div class="navbarSidebar_Menu">
+            <a href="/index.html">
+                <div>
+                    <i class="ri-home-3-line"></i>
+                    <button>Home</button>
+                </div>
+            </a>
+            <a href="/pages/archived.html">
+                <div>
+                    <i class="ri-delete-bin-3-line"></i>
+                    <button>Archived</button>
+                </div>
+            </a>
+        </div>
+
+        <div class="navbarSidebar_Tags">
+            <span>TAGS</span>
+            
+            <nav class="contaienr_list_tag">
+               
+            </nav>
+        </div>
+    </div>
+
+    <div class="container_Body">
+        <div class="navbar_Header">
+            <div class="inputSearching">
+                <i class="ri-search-2-line"></i>
+                <input type="search" name="" id="inputSearhBookmark" placeholder="Search by title...">
+            </div>
+
+            <div>
+                <div class="navbarButton_Register">
+                    <a href="http://127.0.0.1:5500/pages/log-in.html">
+                        <button>Log In</button>
+                    </a>
+                </div>
+
+                <div class="navbarLogoUser" id="userNameView" style="display: none;">
+                    <span id="userName-dashboard">Loading Name...</span>
+
+                    <div class="option-menu-user">
+                       <div>
+                            <button class="btnCloseSession">
+                                Logout
+                                <i class="ri-logout-box-r-line"></i>
+                            </button>
+                       </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container_CardsBookmarks">
+            <header class="header_Title">
+                <span>Bookmarks Archived</span>
+            </header>
+
+            <div class="cards_Bookmarks">
+                 
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="/scripts/archived.js"></script>
+</body>
+</html>

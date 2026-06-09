@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles/app.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Bookmark Manager | Pablodev</title>
+    <link rel="icon" type="image/png" href="/src/logo_web.png">
+</head>
+<body>
+    
+    <div class="containerModalAgreeCard" style="display: none;">
+        <div class="wrapperModalAgreeCard">
+            <header>
+                <nav>
+                    <div class="logoModal">
+                        <i class="ri-link-unlink"></i>
+                    </div>
+
+                    <div class="titleModal">
+                        <span>Add New Bookmark</span>
+                        Save a new link to your library
+                    </div>
+                </nav>
+
+                <button class="closeModalAddLink">
+                    <i class="ri-close-large-line"></i>
+                </button>
+            </header>
+
+            <div class="containerAgreeLink">
+                <div>
+                    <span>URL</span>
+                    <input type="text" name="" id="input-url" placeholder="https://example.com/" required>
+                </div>
+                 <div>
+                    <span>Title</span>
+                    <input type="text" name="" id="input-title" placeholder="Enter page title..." required>
+                </div>
+                <div>
+                    <span>Description</span>
+                    <input type="text" name="" id="input-description" placeholder="Enter page description..." maxlength="80" required>
+                </div>
+            </div>
+
+            <div class="containerAgreeTags">
+                <span>Tags</span>
+
+                <section>
+                    <div class="addCategoriesLink">
+                       
+                    </div>
+                    
+                    <div>
+                        <input type="text" name="" id="inputAddNameCategorie" placeholder="Add tag..." required>
+                        <button class="btnAddCategoryInfo" style="display: none;">
+                            <i class="ri-add-line"></i>
+                        </button>
+                    </div>
+                </section>
+            </div>
+
+            <footer>
+                <button>Cancel</button>
+                <button class="btnAddLinkDates">Add Bookmark</button>
+            </footer>
+        </div>
+    </div>
+
+    <div class="navbar_Sidebar">
+        <div class="logo_NavbarSideber">
+            <div>
+                <i class="ri-bookmark-line"></i>
+            </div>
+            Bookmark Manager
+        </div>
+
+        <div class="navbarSidebar_Menu">
+            <a href="/index.html">
+                <div>
+                    <i class="ri-home-3-line"></i>
+                    <button>Home</button>
+                </div>
+            </a>
+            <a href="/pages/archived.html">
+                <div>
+                    <i class="ri-delete-bin-3-line"></i>
+                    <button>Archived</button>
+                </div>
+            </a>
+        </div>
+
+        <div class="navbarSidebar_Tags">
+            <span>TAGS</span>
+
+            <nav class="contaienr_list_tag">
+                
+            </nav>
+        </div>
+    </div>
+
+    <div class="container_Body">
+        <div class="navbar_Header">
+            <div class="inputSearching">
+                <i class="ri-search-2-line"></i>
+                <input type="search" name="" id="inputSearhBookmark" placeholder="Search by title...">
+            </div>
+
+            <div>
+                <div class="navbarButtonCreateLink">
+                    <button class="openModalCreateLink"><i class="ri-add-line"></i> Add Bookmark</button>
+                </div>
+
+                <div class="navbarButton_Register">
+                    <a href="http://127.0.0.1:5500/pages/log-in.html">
+                        <button>Log In</button>
+                    </a>
+                </div>
+
+                <div class="navbarLogoUser" id="userNameView" style="display: none;">
+                    <span id="userName-dashboard">Loading Name...</span>
+
+                    <div class="option-menu-user">
+                       <div>
+                            <button class="btnCloseSession">
+                                Logout
+                                <i class="ri-logout-box-r-line"></i>
+                            </button>
+                       </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container_CardsBookmarks">
+            <section class="sectionCards" >
+                <header class="header_Title">
+                    <span>All bookmarks</span>
+                </header>
+                
+                <div class="cards_Bookmarks" >
+                   
+                </div>
+            </section>
+
+            <section class="wrapperNoTHereCards container_View">
+                <div class="logo">
+                    <img src="/src/logo.png" alt="">
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 12px;">
+                    <span>Tu Biblioteca esta lista</span>
+                    Empieza a guardar tus enlaces favoritos para verlos aqui. <br>
+                    Organiza tu mundo digital con facilidad.
+                </div>
+                <button class="btnTwoOpenModalCreateBookmark">
+                    <i class="ri-link-unlink-m"></i> 
+                    Añadir Marcador
+                </button>
+            </section>
+        </div>
+    </div>
+
+    <script type="module" src="/scripts/app.js"></script>
+</body>
+</html>

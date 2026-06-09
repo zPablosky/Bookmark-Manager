@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles/register-log.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Sign In Bookmark | Pablodev</title>
+    <link rel="icon" type="image/png" href="/src/logo_web.png">
+</head>
+<body>
+    
+    <div class="container-alert-message">
+        <div class="wrapper-alert">
+            <span>Welcome! You have been successfully registered</span>
+        </div>
+    </div>
+
+    <div class="container-form-sign-in" >
+        <header>
+            <span>Bookmar Manager</span>
+            <p>Create your account</p>
+            Start organizing your digital world systematically.
+        </header>
+
+        <form class="form-sing-in" id="sign-up-form">
+            <div class="input-form">
+                <label for="username">Username</label>
+                
+               <article>
+                    <i class="ri-user-line"></i>
+                    <input type="text" id="username-input" placeholder="homelander" required>
+               </article>
+            </div>
+
+            <div class="input-form">
+                <label for="email">Email Address</label>
+                
+                <article>
+                    <i class="ri-mail-line"></i>
+                    <input type="email" id="email-input" placeholder="name@company.com" required>
+                </article>
+            </div>
+
+            <div class="input-form"> 
+                <label for="password">Password</label>
+                
+                <article>
+                    <i class="ri-lock-line"></i>
+                    <input type="password" id="password-input" placeholder="********" minlength="8" required>
+                    <button type="button" class="btnViewPassword">
+                        <i class="ri-eye-line" style="cursor: pointer;"></i>
+                    </button>
+                </article>
+                
+                <span>Must be at least 8 characters'long.</span>
+            </div>
+
+            <div class="sectionCreateAccount">
+                <button type="submit" id="btn-createAccount">Create Account <i class="ri-arrow-right-line"></i></button>
+    
+                <span>------------------------------------- Or -------------------------------------</span>
+    
+                <div class="AccountOption">
+                    <div>
+                        Already have an account?
+                    </div>
+                    <div>
+                        <a href="/pages/log-in.html">
+                            Log In
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <script type="module" src="/scripts/sign-up.js"></script>
+</body>
+</html>

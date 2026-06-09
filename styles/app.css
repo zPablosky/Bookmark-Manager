@@ -1,0 +1,653 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --color_Background: rgba(203, 225, 250, 0.692);
+    --prmary_Color: rgb(2, 90, 2);
+    --primary_Text: rgba(2, 6, 58, 0.993);
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: var(--color_Background);
+    height: 100vh;
+    font-family: "Inter", sans-serif;
+}
+
+.navbar_Sidebar{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    background-color: #fff;
+    border-right: 0.25px solid rgba(110, 122, 131, 0.295);
+    position: fixed;
+    height: 100vh;
+}
+
+.navbar_Sidebar .logo_NavbarSideber{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--prmary_Text);
+    padding: 12px 16px;
+}
+
+.navbar_Sidebar .logo_NavbarSideber div{
+    background-color: var(--prmary_Color);
+    color: #fff;
+    padding: 6px 8px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.navbar_Sidebar .navbarSidebar_Menu{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0px 10px;
+    margin-top: -15px;
+}
+
+.navbar_Sidebar .navbarSidebar_Menu a{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    width: 100%;
+}
+
+.navbar_Sidebar .navbarSidebar_Menu div{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    width: 100%;
+}
+
+.navbar_Sidebar .navbarSidebar_Menu div button{
+    border: none;
+    background-color: transparent;
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--primary_Text);
+    cursor: pointer;
+}
+
+.navbar_Sidebar .navbarSidebar_Menu div i{
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary_Text);
+}
+
+.navbar_Sidebar .navbarSidebar_Menu div:hover{
+    transition: all .3s ease;
+    background-color: var(--color_Background);
+    cursor: pointer;
+}
+
+.navbarSidebar_Tags{
+    overflow-y: scroll;
+    padding-bottom: 24px;
+}
+
+.navbarSidebar_Tags span{
+    display: flex;
+    flex-direction: column;
+    padding: 0px 24px;
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--primary_Text);
+}
+
+.navbarSidebar_Tags .list_Tag{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4px 22px;
+    margin-top: 12px;
+}
+
+.navbarSidebar_Tags .list_Tag .tag_Select{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--primary_Text);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.navbarSidebar_Tags .list_Tag .tag_Select button{
+    padding: 10px;
+    cursor: pointer;
+    border: 1px solid rgba(148, 150, 184, 0.692);
+    border-radius: 6px;
+    background-color: transparent;
+}
+
+.navbarSidebar_Tags .list_Tag .tag_Select button:hover{
+    background-color: var(--color_Background);
+    transition: all .3s ease;
+}
+
+.buttonTagSelect{
+    background-color: var(--color_Background);
+    transition: all .3s ease;
+}
+
+.navbarSidebar_Tags .list_Tag div span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--primary_Text);
+    background-color: var(--color_Background);
+    padding: 6px 10px;
+    border-radius: 50px;
+    font-size: 14px;
+}
+
+.container_Body{
+    background-color: transparent;
+    padding-left: 14em;
+}
+
+.container_Body .navbar_Header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4px 24px;
+    background-color: #fff;
+    height: 55px;
+    box-shadow: 0 4px 12px rgba(1, 41, 16, 0.062);
+}
+
+.container_Body .navbar_Header .inputSearching{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    border: 1px solid rgba(148, 150, 184, 0.692);
+    padding: 6px 16px;
+    border-radius: 8px;
+    width: 350px;
+}
+
+.container_Body .navbar_Header .inputSearching i{
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--primary_Text);
+    cursor: pointer;
+}
+
+.container_Body .navbar_Header .inputSearching input{
+    border: none;
+    font-size: 16px;
+    color: var(--primary_Text);
+    outline: none;
+    width: 100%;
+}
+
+.container_Body .navbar_Header div{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.container_Body .navbar_Header div .navbarButtonCreateLink button{
+    background-color: var(--prmary_Color);
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    color: #fff;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+.container_Body .navbar_Header div .navbarButton_Register{
+    padding: 0px 12px;
+    border-left: 1px solid rgba(148, 150, 184, 0.432);
+}
+
+.container_Body .navbar_Header div .navbarButton_Register button{
+    font-size: 15px;
+    border: none;
+    background-color: transparent;
+    color: var(--primary_Text);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.container_Body .navbar_Header div .navbarButtonCreateLink button:hover{
+    background-color: rgb(1, 51, 1);
+    transition: all .3s ease;
+}
+
+.navbarLogoUser span{
+    color: var(--primary_Text);
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.navbarLogoUser .option-menu-user{
+    position: absolute;
+    padding: 0px 8px;
+}
+
+.navbarLogoUser .option-menu-user div{
+    display: flex;
+    justify-content: center;
+    background-color: #fff;
+    padding: 12px 16px;
+    border-radius: 0px 0px 12px 12px;
+    width: 120px;
+    margin-top: 20px;
+    margin-left: -75px;
+    box-shadow: 0 0 24px 4px rgba(1, 41, 16, 0.062);
+}
+
+.navbarLogoUser .option-menu-user div button{
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+    color: var(--primary_Text);
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.navbarLogoUser .option-menu-user div button:hover{
+    color: rgba(69, 70, 99, 0.993);
+    transition: all .3s ease;
+}
+
+.container_Body .container_CardsBookmarks{
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    padding: 26px 24px;
+    margin-left: 12px;
+}
+
+.container_Body .sectionCards{
+    display: flex; 
+    flex-direction: column; 
+    gap: 24px;
+}
+
+.container_CardsBookmarks .wrapperNoTHereCards{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding: 24px;
+    text-align: center;
+    font-size: 14px;
+    color: var(--primary_Text);
+}
+
+.container_CardsBookmarks .wrapperNoTHereCards .logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 0 24px 4px rgba(0, 0, 0, 0.150);
+}
+
+.container_CardsBookmarks .wrapperNoTHereCards span{
+    color: rgb(1, 51, 1);
+    font-weight: 800;
+    font-size: 2em;
+}
+
+.container_CardsBookmarks .wrapperNoTHereCards button{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background-color: rgb(1, 51, 1);
+    border: none;
+    color: #fff;
+    border-radius: 10px;
+    font-weight: 600;
+    padding: 14px 28px;
+    cursor: pointer;
+}
+
+.container_CardsBookmarks .wrapperNoTHereCards button:hover{
+    background-color: rgb(2, 90, 2);
+    box-shadow: 0 0 24px 4px rgba(0, 0, 0, 0.150);
+    transition: all .3s ease;
+}
+
+.container_CardsBookmarks .wrapperNoTHereCards .logo img{
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+}
+
+.container_Body .container_CardsBookmarks .header_Title span{
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--primary_Text);
+}
+
+.container_Body  .cards_Bookmarks{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    gap: 24px;
+}
+
+.cards_Bookmarks .card{
+    padding: 12px;
+    background-color: #fff;
+    box-shadow: 0 4px 12px rgba(1, 41, 16, 0.062);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.cards_Bookmarks .card header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+    border-bottom: 1px solid rgba(173, 175, 216, 0.692);
+    padding-bottom: 16px;
+}
+
+.cards_Bookmarks .card header .card_title:nth-child(1){
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-radius: 8px;
+    padding: 1px 10px;
+}
+
+.cards_Bookmarks .card header .card_title div:nth-child(1){
+    padding: 4px 8px;
+    border: 1px solid rgba(148, 150, 184, 0.692);
+    border-radius: 6px;
+}
+
+.cards_Bookmarks .card header div:nth-child(2){
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    font-size: 10px;
+    font-weight: 400;
+}
+
+.cards_Bookmarks .card header div:nth-child(2) span{
+    color: var(--primary_Text);
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.cards_Bookmarks .card header div:nth-child(2) button{
+    padding: 4px 4px;
+    border-radius: 8px;
+    border: 1px solid rgba(148, 150, 184, 0.692);
+    cursor: pointer;
+}
+
+.cards_Bookmarks .card header div:nth-child(2) button i{
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--primary_Text);
+}
+
+.cards_Bookmarks .card .textInfoCard{
+    padding: 8px 0px;
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--primary_Text);
+    border-bottom: 1px solid rgba(173, 175, 216, 0.692);
+}
+
+.cards_Bookmarks .card .textInfoCard nav{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 0px;
+}
+
+.cards_Bookmarks .card .textInfoCard nav div{
+    background-color: var(--color_Background);
+    color: var(--primary_Text);
+    padding: 4px 12px;
+    border-radius: 6px;
+}
+
+.cards_Bookmarks .card .datesCard{
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.cards_Bookmarks .card .datesCard div{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0px 12px;
+    padding-top: 6px;
+}
+
+.cards_Bookmarks .card .datesCard div article{
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--primary_Text);
+}
+
+.cards_Bookmarks .card .datesCard button{
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.containerModalAgreeCard{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(1, 51, 1, 0.404);
+    backdrop-filter: blur(1px);
+    position: fixed;
+    z-index: 2;
+    width: 100%;
+    height: 100vh;
+}
+
+.containerModalAgreeCard .wrapperModalAgreeCard{
+    width: 600px;
+    background-color: #fff;
+    border-radius: 10px;
+}
+
+.containerModalAgreeCard .wrapperModalAgreeCard header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(148, 150, 184, 0.432);
+    padding: 24px;
+    padding-bottom: 22px;
+}
+
+.containerModalAgreeCard .wrapperModalAgreeCard header nav{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.containerModalAgreeCard .wrapperModalAgreeCard header nav .logoModal{
+    background-color: var(--prmary_Color);
+    padding: 6px 10px;
+    font-size: 24px;
+    border-radius: 8px;
+    color: #fff;
+}
+
+.containerModalAgreeCard .wrapperModalAgreeCard header nav .titleModal{
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    font-size: 14px;
+    color: var(--primary_Text);
+}
+
+.containerModalAgreeCard .wrapperModalAgreeCard header nav .titleModal span{
+    color: var(--primary_Text);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.containerModalAgreeCard .wrapperModalAgreeCard header button{
+    border: none;
+    background-color: transparent;
+    font-size: 20px;
+    color: var(--primary_Text);
+    cursor: pointer;
+}
+
+.containerModalAgreeCard .wrapperModalAgreeCard  .containerAgreeLink{
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding: 24px;
+}
+
+.containerModalAgreeCard .wrapperModalAgreeCard  .containerAgreeLink div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--primary_Text);
+}
+
+.containerModalAgreeCard .wrapperModalAgreeCard  .containerAgreeLink div input{
+    border: 1px solid rgba(148, 150, 184, 0.432);
+    background-color: rgba(177, 179, 219, 0.301);
+    padding: 12px 16px;
+    color: var(--primary_Text);
+    border-radius: 8px;
+    outline: none;
+    font-size: 18px;
+}
+
+.containerModalAgreeCard .wrapperModalAgreeCard .containerAgreeTags{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 24px;
+}
+
+.containerModalAgreeCard .wrapperModalAgreeCard .containerAgreeTags span{
+    color: var(--primary_Text);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.containerModalAgreeCard .wrapperModalAgreeCard .containerAgreeTags section,
+.containerModalAgreeCard .wrapperModalAgreeCard .containerAgreeTags section .addCategoriesLink{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.containerModalAgreeCard .wrapperModalAgreeCard .containerAgreeTags div:nth-child(2){
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    justify-content: space-between;
+    border: 4px dotted rgba(173, 175, 216, 0.692);
+    padding: 4px 12px;
+    border-radius: 10px;
+    width: 130px;
+    outline:  none;
+}
+
+.containerModalAgreeCard .wrapperModalAgreeCard .containerAgreeTags div:nth-child(2) input{
+    border: none;
+    outline: none;
+    text-align: left;
+    padding: 0;
+    font-size: 16px;
+    outline:  none;
+    color: var(--primary_Text);
+    width: 100%;
+}
+
+.containerModalAgreeCard .wrapperModalAgreeCard .containerAgreeTags div:nth-child(2) button{
+    border: none;
+    cursor: pointer;
+    color: var(--primary_Text);
+    font-weight: 700;
+    padding: 0;
+}
+
+.containerModalAgreeCard .wrapperModalAgreeCard .containerAgreeTags div article{
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 4px 12px;
+    border-radius: 10px;
+}
+
+.containerModalAgreeCard .wrapperModalAgreeCard footer{
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    gap: 24px;
+    background-color: rgba(173, 216, 198, 0.692);
+    border-top: 1px solid rgb(173, 216, 198);
+    padding: 24px;
+}
+
+.containerModalAgreeCard .wrapperModalAgreeCard footer button:nth-child(1){
+    border: none;
+    background-color: transparent;
+    font-size: 17px;
+    font-weight: 700;
+    color: #000;
+    cursor: pointer;
+}
+
+.containerModalAgreeCard .wrapperModalAgreeCard footer button:nth-child(2) {
+    padding: 8px 26px;
+    background-color: var(--prmary_Color);
+    color: #fff;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 24px 16px rgba(0, 0, 0, 0.151);
+    border: none;
+}
+
+.navbarLog_Display{
+    display: none;
+}
+
+.optionMenu_Display{
+    display: none;
+}
+
+.filterCard {
+    display: none;
+}
+
+.container_View{
+    display: none;
+}
+
+.container_View2{
+    display: block;
+}

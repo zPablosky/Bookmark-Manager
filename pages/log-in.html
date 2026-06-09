@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles/register-log.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" integrity="sha512-XcIsjKMcuVe0Ucj/xgIXQnytNwBttJbNjltBV18IOnru2lDPe9KRRyvCXw6Y5H415vbBLRm8+q6fmLUU7DfO6Q==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Log In Bookmark | Pablodev</title>
+    <link rel="icon" type="image/png" href="/src/logo_web.png">
+</head>
+<body>
+    
+    <div class="container-alert-message">
+        <div class="wrapper-alert">
+            <span class="info-alert">Welcome back! You have successfully logged in</span>
+        </div>
+    </div>
+
+    <div class="container-form-log-in" >
+        <header>
+            <span>Welcome back to Bookmark Manager</span>
+            <p>Ready to access your library of Bookmark.</p>
+        </header>
+
+        <form class="form-log-in">
+            <div class="input-form-log-in">
+                <label for="login-email">Email address</label>
+
+                <article>
+                    <i class="ri-mail-line"></i>
+                    <input type="email" id="email-input" placeholder="name@company.com" required>
+                </article>
+            </div>
+
+            <div class="input-form-log-in"> 
+                <label for="login-password">Password</label>
+                
+                <article>
+                    <i class="ri-lock-line"></i>
+                    <input type="password" id="password-input" placeholder="********" required>
+                    <div class="btnViewPassword">
+                        <i class="ri-eye-line" style="cursor: pointer;"></i>
+                    </div>
+                </article>
+            </div>
+
+            <div class="start-sign-in">
+                <button type="submit">Sign In</button>
+    
+                <span>
+                    ------------------------------------ Or -------------------------------------
+                    <span>
+                
+                <div class="AccountOption">
+                    <div>
+                        Don't have an account?
+                    </div>
+                    <div>
+                        <a href="/pages/register-log.html">
+                            Sign Up
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <script type="module" src="/scripts/log-in.js"></script>
+</body>
+</html>
